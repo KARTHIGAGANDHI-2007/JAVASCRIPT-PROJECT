@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BOOKSKY</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="navbar">
+         <h1>BOOKSKY</h1>
+    </div>
+        <div class="container"><!-- big box -->
+            <div class="book-container"> <!--  para box-->
+                <h1>Skybound Stories</h1> <!--  title-->
+                <h3>karthigagandhi</h3> 
+                <p>BookSky is a visionary platform created to bring knowledge, imagination, and learning together under one limitless sky. Just like the sky has no boundaries, BookSky represents endless opportunities to explore stories, ideas, and innovation. It is designed to inspire readers and learners to dream bigger, think deeper, and grow stronger through the power of books and digital knowledge. BookSky is not just a name — it is a movement towards smarter learning and a brighter future.</p>
+ <button onclick="deletebook(event)">DELETE</button>
+            </div>
+             <div class="popup-overlay"></div>
+        </div>
+       <div class="popup-box">
+        <h2>ADD BOOK</h2>
+        <form>
+            <input type="text"placeholder="BOOK TITLE"id="book-title-input">
+              <input type="text"placeholder="BOOK AUTHOR"id="book-authore-input">
+                <textarea  placeholder="DETAILS"id="book-descrption -input"></textarea>
+                <button id="add-book">ADD-BOOK</button>
+                <button id="cancel-POPUP">CANCEL-BOOK</button>
+        </form>
+       </div>
+       
+        <button class="add-button" id="add-popup-button">+</button>
+     
+       
+    <script src="script.js"></script>
+</body>
+</html>
